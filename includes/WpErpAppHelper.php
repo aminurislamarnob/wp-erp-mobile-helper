@@ -112,6 +112,7 @@ final class WpErpAppHelper {
         $this->container['payment_request_api']->register_routes();
         $this->container['user_api']->register_routes();
         $this->container['biometric_api']->register_routes();
+        $this->container['modules_api']->register_routes();
 	}
 
     /**
@@ -199,6 +200,7 @@ final class WpErpAppHelper {
         $this->container['payment_request_api'] = new PaymentRequestController();
         $this->container['user_api']            = new UserController();
         $this->container['biometric_api']       = new BiometricAuthController();
+        $this->container['modules_api']         = new ModulesController();
         $this->container['standup_log']    = new StandupLogManager();
         $this->container['standup_widget'] = new StandupWidget();
     }
